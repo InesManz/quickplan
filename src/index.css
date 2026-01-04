@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  /* No centramos con flex (eso era lo que molestaba) */
+  background: #0b1020;
+  color: #e9ecf1;
+}
+
+/* Links base (tu App.css ya pone mucho estilo, esto es solo base) */
+a {
+  color: inherit;
+  text-decoration: underline;
+}
+a:hover {
+  opacity: 0.85;
+}
+
+/* Herencia de tipografía */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
